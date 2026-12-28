@@ -1,5 +1,17 @@
 # VECTRA-3D
 
+[![Live demo](https://img.shields.io/badge/live_demo-open-2ea44f)](https://shorekeeper-like-bread.github.io/vectra-3d/)
+
+**[Try it in your browser](https://shorekeeper-like-bread.github.io/vectra-3d/)**: a desktop computer with a graphics card is best.
+
+![Following a delivery drone over the city](docs/images/city.webp)
+
+<details><summary>The same city at night</summary>
+
+![The city at night, with street lights and lit landing pads](docs/images/night.webp)
+
+</details>
+
 A deterministic 3D city with autonomous drones and road traffic, and a scene editor inside it. TypeScript, Three.js on
 WebGL2, hand-written GLSL, React.
 
