@@ -150,3 +150,7 @@ buildings, 40 drones and 260 vehicles. The display limits the frame rate to 60 p
 - Trees and lamps are no obstacles for drones. No tree is taller than the lowest flight level.
 - Rain changes light, streets and reflections, not the grip of the tyres.
 - A vehicle in front of which a building appears stops harder than its brakes allow, so that it does not overlap.
+
+## License
+
+[Apache License 2.0](LICENSE).
